@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { parseBusinessConfig } from '../../../config/business.schema';
+import { dictionaries } from '../../../i18n';
+import { legalPlaceholders } from '../../../i18n/legal';
+export function getStaticPaths(){
+  const leads=import.meta.glob('../../../config/leads/*.json',{eager:true,import:'default'});
+  return Object.entries(leads).flatMap(([source,value])=>{const business=parseBusinessConfig(value,source);return business.fictional?[]:[{params:{slug:business.slug},props:{business}}]});
+}
+const {business}=Astro.props;const labels=dictionaries[business.locale];const legal=legalPlaceholders[business.locale];
+---
+<BaseLayout title={`${labels.legal} · ${business.businessName}`} description={legal.legal} locale={business.locale} preview={false}>
+  <main class="legal-page"><a class="legal-home" href={`/site/${business.slug}/`}>← {labels.home}</a><p class="eyebrow">{business.businessName}</p><h1>{labels.legal}</h1><p>{legal.legal}</p><div class="placeholder-panel"><strong>{business.businessName}</strong><p>{business.addressLabel || business.address.addressLocality}</p><p>{business.email}</p></div></main>
+</BaseLayout>

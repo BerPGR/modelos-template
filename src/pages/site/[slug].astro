@@ -1,0 +1,10 @@
+---
+import BusinessSite from '../../components/BusinessSite.astro';
+import { parseBusinessConfig } from '../../config/business.schema';
+export function getStaticPaths(){
+  const leads=import.meta.glob('../../config/leads/*.json',{eager:true,import:'default'});
+  return Object.entries(leads).flatMap(([source,value])=>{const business=parseBusinessConfig(value,source);return business.fictional?[]:[{params:{slug:business.slug},props:{business}}]});
+}
+const {business}=Astro.props;
+---
+<BusinessSite business={business} concept={false} />

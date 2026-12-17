@@ -1,0 +1,4 @@
+---
+const { labels, copy, ctaHref, sectionOrder=8 }=Astro.props;
+---
+<section class="final-cta ordered-section" style={`--order:${sectionOrder}`}><div class="container"><p class="eyebrow">{labels.contact}</p><h2>{copy.finalHeading}</h2><p>{copy.finalBody}</p><a class="button" href={ctaHref}>{copy.cta} ↗</a></div></section>

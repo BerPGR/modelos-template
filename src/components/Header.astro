@@ -1,0 +1,13 @@
+---
+const { business, labels, copy, navigation, ctaHref }=Astro.props;
+---
+<header class="header">
+  <a class="brand" href="#top" aria-label={`${business.businessName} · ${labels.home}`}>
+    {business.logo ? <img class="brand-logo" src={business.logo} alt="" width="40" height="40" /> : <span class="brand-mark" aria-hidden="true">{business.businessName.slice(0,1)}</span>}
+    <span>{business.businessName}</span>
+  </a>
+  <nav aria-label={labels.nav}>
+    {navigation.map((item)=><a href={`#${item.id}`}>{item.label}</a>)}
+  </nav>
+  <a class="header-cta" href={ctaHref}>{business.cta || copy.cta}<span aria-hidden="true"> ↗</span></a>
+</header>

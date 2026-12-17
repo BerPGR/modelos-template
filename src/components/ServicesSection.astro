@@ -1,0 +1,8 @@
+---
+const { business, labels, copy, sectionOrder=1 }=Astro.props;
+---
+<section id="services" class="section services ordered-section" style={`--order:${sectionOrder}`}>
+  <div class="container"><div class="section-top"><div><p class="eyebrow">01 / {labels.services}</p><h2 class="section-heading">{copy.serviceHeading}</h2></div><p class="section-lead">{business.intro}</p></div>
+    <div class="service-grid">{business.services.map((service,index)=><article class="service-card"><span class="service-index">{String(index+1).padStart(2,'0')}</span><div><h3>{service.name}</h3><p>{service.description}</p>{service.priceFrom&&<span class="price">{labels.from} {service.priceFrom}</span>}</div></article>)}</div>
+  </div>
+</section>

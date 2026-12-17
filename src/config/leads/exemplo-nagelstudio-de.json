@@ -1,37 +1,116 @@
 {
   "slug": "atelier-rose-nagelstudio-berlin",
   "businessName": "Atelier Rosé Nagelstudio",
-  "category": "Nagelstudio · Maniküre & Nail Art",
+  "category": "Nagelstudio · Maniküre und Nageldesign",
   "city": "Berlin",
   "country": "Deutschland",
   "locale": "de",
   "niche": "beauty",
   "primaryColor": "#a95168",
-  "heroImage": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1600&q=85",
+  "heroImage": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1600&q=82",
+  "heroImageAlt": "Maniküre in einem Nagelstudio mit sorgfältig lackierten Nägeln",
   "title": "Atelier Rosé | Nagelstudio in Berlin",
-  "description": "Ein fiktives Nagelstudio in Berlin für gepflegte Maniküre, Farbe und Nail Art.",
+  "description": "Fiktives Nagelstudio in Berlin für Maniküre, gepflegte Nägel und individuelles Nageldesign.",
   "headline": "Deine Hände. Dein Stil.",
-  "cta": "Termin anfragen",
-  "intro": "Sorgfältige Maniküre, gepflegte Nägel und feine Nail Art – mit Zeit für deinen persönlichen Look.",
+  "intro": "Sorgfältige Maniküre, gepflegte Nägel und dezentes Nageldesign – mit Zeit für deinen persönlichen Look.",
   "services": [
-    { "name": "Klassische Maniküre", "description": "Nägel in Form bringen, Nagelhaut pflegen und mit einem natürlichen Finish abrunden." },
-    { "name": "Farbe & Shellac", "description": "Eine glänzende Farbe, sorgfältig aufgetragen und passend zu deinem Stil." },
-    { "name": "Nail Art", "description": "Dezente Details oder ein individuelles Design – gemeinsam finden wir deinen Look." },
-    { "name": "Pediküre", "description": "Eine entspannte Pflege für Füße und Nägel, mit oder ohne Farblack." }
+    {
+      "name": "Klassische Maniküre",
+      "description": "Nägel in Form bringen, Nagelhaut pflegen und mit einem natürlichen Finish abrunden."
+    },
+    {
+      "name": "Farbe und UV-Lack",
+      "description": "Eine glänzende Farbe, sorgfältig aufgetragen und passend zu deinem Stil."
+    },
+    {
+      "name": "Nageldesign",
+      "description": "Dezente Details oder ein individuelles Design – gemeinsam finden wir deinen Look."
+    },
+    {
+      "name": "Pediküre",
+      "description": "Entspannte Pflege für Füße und Nägel, mit oder ohne Farblack."
+    },
+    {
+      "name": "Naturnagelverstärkung",
+      "description": "Zusätzliche Stabilität und ein gepflegtes Finish für deine Naturnägel."
+    }
   ],
   "gallery": [
-    "https://images.unsplash.com/photo-1571290274554-6a2eaa771e5f?auto=format&fit=crop&w=1000&q=80",
-    "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1000&q=80"
+    {
+      "src": "https://images.unsplash.com/photo-1571290274554-6a2eaa771e5f?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Gepflegte Nägel mit einem eleganten Farbfinish"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Maniküre mit glänzendem Nagellack"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Kreative Nageldesign-Details auf gepflegten Nägeln"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Farbauswahl und Materialien für ein Nageldesign"
+    }
   ],
   "hours": [
-    { "day": "Dienstag – Freitag", "open": "10:00", "close": "19:00" },
-    { "day": "Samstag", "open": "10:00", "close": "16:00" }
+    {
+      "dayOfWeek": "Monday",
+      "closed": true
+    },
+    {
+      "dayOfWeek": "Tuesday",
+      "open": "10:00",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Wednesday",
+      "open": "10:00",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Thursday",
+      "open": "10:00",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Friday",
+      "open": "10:00",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Saturday",
+      "open": "10:00",
+      "close": "16:00"
+    },
+    {
+      "dayOfWeek": "Sunday",
+      "closed": true
+    }
   ],
-  "address": "Kreuzberg, Berlin",
+  "address": {
+    "streetAddress": "Beispielstraße 0",
+    "postalCode": "00000",
+    "addressLocality": "Berlin",
+    "addressRegion": "Berlin",
+    "addressCountry": "DE"
+  },
+  "addressLabel": "Beispielstraße, Berlin",
   "faqs": [
-    { "question": "Muss ich vorab einen Termin vereinbaren?", "answer": "Am besten schreibst du uns vorher, damit wir gemeinsam einen passenden Termin finden." },
-    { "question": "Kann ich eigene Nail-Art-Ideen mitbringen?", "answer": "Sehr gern. Zeig uns deine Inspiration – wir besprechen zusammen, was am besten passt." }
+    {
+      "question": "Muss ich vorab einen Termin vereinbaren?",
+      "answer": "Am besten schreibst du uns vorher, damit wir gemeinsam einen passenden Termin finden."
+    },
+    {
+      "question": "Kann ich eigene Ideen für mein Nageldesign mitbringen?",
+      "answer": "Sehr gern. Zeig uns deine Inspiration – wir besprechen zusammen, was gut umsetzbar ist."
+    },
+    {
+      "question": "Wie lange hält UV-Lack?",
+      "answer": "Das hängt von Nägeln und Alltag ab. Wir erklären dir beim Termin gern die Pflege und das Entfernen."
+    }
   ],
+  "sameAs": [],
   "fictional": true,
   "watermark": true
 }

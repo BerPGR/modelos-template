@@ -1,0 +1,5 @@
+---
+const { business, labels, copy }=Astro.props;
+const url=business.whatsapp?`https://wa.me/${business.whatsapp.replace(/\D/g,'')}?text=${encodeURIComponent(`${business.businessName} · ${copy.cta}`)}`:undefined;
+---
+{url&&<a class="floating-wa" href={url} aria-label={labels.whatsapp} target="_blank" rel="noreferrer"><span aria-hidden="true">✳</span><span>WhatsApp</span></a>}

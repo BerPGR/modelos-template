@@ -1,3 +1,112 @@
 {
-  "slug":"northside-bike-repair","businessName":"Northside Bike Repair","category":"Bicycle repair","city":"Amsterdam","country":"Netherlands","locale":"nl","niche":"services","primaryColor":"#315bb7","heroImage":"https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1600&q=85","title":"Northside Bike Repair | Amsterdam","description":"Een fictieve werkplaats voor fietsonderhoud en reparaties in Amsterdam.","headline":"Snel weer op weg.","intro":"Vakkundig onderhoud en praktische reparaties, met aandacht voor iedere rit.","services":[{"name":"Onderhoudsbeurt","description":"Een controle van remmen, banden en aandrijving."},{"name":"Reparatie","description":"Vertel ons wat er aan de hand is en we denken met je mee."}],"hours":[{"day":"Maandag - zaterdag","open":"09:00","close":"18:00"}],"address":"Haarlemmerdijk, Amsterdam","phone":"+31 20 000 0000","whatsapp":"31200000000","mapsUrl":"https://maps.google.com/?q=Amsterdam+Netherlands","faqs":[{"question":"Kan ik zonder afspraak langskomen?","answer":"Stuur eerst een bericht om te vragen wat op dat moment mogelijk is."}],"fictional":true,"watermark":true
+  "slug": "northside-bike-repair",
+  "businessName": "Noordhoek Fietsservice",
+  "category": "Fietsenmaker en onderhoud",
+  "city": "Amsterdam",
+  "country": "Nederland",
+  "locale": "nl",
+  "niche": "services",
+  "primaryColor": "#315bb7",
+  "heroImage": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=1600&q=82",
+  "heroImageAlt": "Stadsfiets klaar voor een onderhoudsbeurt in de werkplaats",
+  "title": "Noordhoek Fietsservice | Amsterdam",
+  "description": "Een fictieve Amsterdamse fietsenmaker voor onderhoud, reparatie en fietsadvies.",
+  "headline": "Snel weer op weg.",
+  "intro": "Vakkundig onderhoud en praktische reparaties, met aandacht voor iedere rit.",
+  "services": [
+    {
+      "name": "Onderhoudsbeurt",
+      "description": "Controle van remmen, banden, verlichting en aandrijving."
+    },
+    {
+      "name": "Reparatie",
+      "description": "Vertel ons wat er aan de hand is; we denken met je mee."
+    },
+    {
+      "name": "Band vervangen",
+      "description": "Een lekke band of versleten buitenband weer in orde."
+    },
+    {
+      "name": "Fietsadvies",
+      "description": "Hulp bij het kiezen en afstellen van je dagelijkse fiets."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Fiets met aandacht voor de onderdelen en het frame"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1511994298241-608e28f14fde?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Fietsen klaar voor een rit door de stad"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Fiets die wordt voorbereid voor onderhoud"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1495584816685-4bdbf1b5057e?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Detail van een stadsfiets in de werkplaats"
+    }
+  ],
+  "hours": [
+    {
+      "dayOfWeek": "Monday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Tuesday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Wednesday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Thursday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Friday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Saturday",
+      "open": "10:00",
+      "close": "16:00"
+    },
+    {
+      "dayOfWeek": "Sunday",
+      "closed": true
+    }
+  ],
+  "address": {
+    "streetAddress": "Voorbeeldstraat 0",
+    "postalCode": "1000 AA",
+    "addressLocality": "Amsterdam",
+    "addressCountry": "NL"
+  },
+  "addressLabel": "Voorbeeldstraat, Amsterdam",
+  "faqs": [
+    {
+      "question": "Kan ik zonder afspraak langskomen?",
+      "answer": "Stuur eerst een bericht om te vragen wat op dat moment mogelijk is."
+    },
+    {
+      "question": "Hoe lang duurt een onderhoudsbeurt?",
+      "answer": "Dat hangt af van de fiets en de werkzaamheden. We geven vooraf een inschatting."
+    },
+    {
+      "question": "Kan ik mijn fiets laten ophalen?",
+      "answer": "Vraag ons naar de mogelijkheden voor jouw buurt."
+    }
+  ],
+  "sameAs": [],
+  "fictional": true,
+  "watermark": true
 }

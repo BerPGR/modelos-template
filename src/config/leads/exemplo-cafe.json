@@ -1,3 +1,117 @@
 {
-  "slug":"boulangerie-petit-matin","businessName":"Petit Matin","category":"Café & bakery","city":"Lyon","country":"France","locale":"fr","niche":"food","primaryColor":"#b75c25","heroImage":"https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1600&q=85","title":"Petit Matin | Café à Lyon","description":"Un café de quartier fictif pour savourer les petits plaisirs du quotidien.","headline":"Les matins ont meilleur goût ici.","intro":"Café soigneusement préparé, douceurs de saison et une table qui vous attend.","services":[{"name":"Café de spécialité","description":"Espresso et boissons préparés à la commande."},{"name":"Pâtisseries du jour","description":"Une sélection imaginée pour accompagner votre café."}],"gallery":["https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80"],"hours":[{"day":"Lundi - Samedi","open":"08:00","close":"18:00"}],"address":"Place Bellecour, Lyon","whatsapp":"33600000003","mapsUrl":"https://maps.google.com/?q=Lyon+France","fictional":true,"watermark":true
+  "slug": "boulangerie-petit-matin",
+  "businessName": "Petit Matin",
+  "category": "Café de quartier et boulangerie",
+  "city": "Lyon",
+  "country": "France",
+  "locale": "fr",
+  "niche": "food",
+  "primaryColor": "#a84d1f",
+  "heroImage": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1600&q=82",
+  "heroImageAlt": "Café de quartier chaleureux avec des tables près des fenêtres",
+  "title": "Petit Matin | Café à Lyon",
+  "description": "Un café fictif de quartier pour savourer les petits plaisirs du quotidien à Lyon.",
+  "headline": "Les matins ont meilleur goût ici.",
+  "intro": "Café soigneusement préparé, douceurs du jour et une table qui vous attend.",
+  "services": [
+    {
+      "name": "Café de spécialité",
+      "description": "Cafés expresso et boissons préparés à la commande."
+    },
+    {
+      "name": "Pâtisseries du jour",
+      "description": "Une sélection imaginée pour accompagner votre café."
+    },
+    {
+      "name": "Petit-déjeuner",
+      "description": "Des options simples pour bien commencer la journée."
+    },
+    {
+      "name": "Déjeuner léger",
+      "description": "Une pause gourmande à savourer sur place."
+    },
+    {
+      "name": "Commande à emporter",
+      "description": "Écrivez-nous pour préparer votre commande."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Comptoir de café avec une ambiance accueillante"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Tasse de café préparée avec soin"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Espace de café lumineux avec des places assises"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Boisson chaude et pâtisserie pour une pause"
+    }
+  ],
+  "hours": [
+    {
+      "dayOfWeek": "Monday",
+      "open": "08:00",
+      "close": "17:00"
+    },
+    {
+      "dayOfWeek": "Tuesday",
+      "open": "08:00",
+      "close": "17:00"
+    },
+    {
+      "dayOfWeek": "Wednesday",
+      "open": "08:00",
+      "close": "17:00"
+    },
+    {
+      "dayOfWeek": "Thursday",
+      "open": "08:00",
+      "close": "17:00"
+    },
+    {
+      "dayOfWeek": "Friday",
+      "open": "08:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Saturday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Sunday",
+      "open": "09:00",
+      "close": "14:00"
+    }
+  ],
+  "address": {
+    "streetAddress": "Rue Exemple, 0",
+    "postalCode": "69000",
+    "addressLocality": "Lyon",
+    "addressCountry": "FR"
+  },
+  "addressLabel": "Rue Exemple, Lyon",
+  "faqs": [
+    {
+      "question": "Peut-on réserver une table ?",
+      "answer": "Écrivez-nous pour vérifier les disponibilités et organiser votre visite."
+    },
+    {
+      "question": "Proposez-vous des options végétariennes ?",
+      "answer": "Les options du jour peuvent varier. Contactez-nous pour connaître la sélection."
+    },
+    {
+      "question": "Puis-je commander à emporter ?",
+      "answer": "Oui, contactez-nous pour préparer votre commande avant votre passage."
+    }
+  ],
+  "sameAs": [],
+  "fictional": true,
+  "watermark": true
 }

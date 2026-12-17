@@ -1,0 +1,5 @@
+---
+const { business, labels, concept=true }=Astro.props;
+const root=`/site/${business.slug}/`;
+---
+<footer class="footer"><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">{business.businessName.slice(0,1)}</span><span>{business.businessName}</span></a><span>{business.city}, {business.country}</span><div class="footer-links">{concept?<span>{labels.concept}</span>:<><a href={`${root}privacy/`}>{labels.privacy}</a><a href={`${root}legal/`}>{labels.legal}</a></>}{business.sameAs.map((url)=><a href={url} target="_blank" rel="noreferrer">{new URL(url).hostname.replace(/^www\./,'')}</a>)}</div></div></footer>

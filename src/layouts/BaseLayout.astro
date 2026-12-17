@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-const { title, description, locale='en', preview=true } = Astro.props;
+const { title, description, locale='en', preview=true, font='Lato' } = Astro.props;
 ---
 <!doctype html>
 <html lang={locale}>
@@ -10,9 +10,7 @@ const { title, description, locale='en', preview=true } = Astro.props;
     <meta name="description" content={description} />
     {preview && <meta name="robots" content="noindex, nofollow" />}
     <title>{title}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Playfair+Display:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <meta name="theme-color" content="#fffaf7" />
   </head>
-  <body><slot /></body>
+  <body class="min-h-screen antialiased" style={`--active-font:"${font}"`}><slot /></body>
 </html>

@@ -1,0 +1,14 @@
+---
+import ResponsiveImage from './ResponsiveImage.astro';
+const { business, copy, ctaHref, className='' }=Astro.props;
+---
+<section id="top" class:list={['hero',className]} style={`--order:0`}>
+  <div class="hero-copy">
+    <p class="eyebrow">{business.category}<span aria-hidden="true"> · </span>{business.city}</p>
+    <h1>{business.headline}</h1>
+    <p class="hero-intro">{business.intro}</p>
+    <div class="hero-actions"><a class="button" href={ctaHref}>{business.cta || copy.cta}<span aria-hidden="true"> ↗</span></a>{business.phone&&<a class="text-link" href={`tel:${business.phone}`}>{business.phone}</a>}</div>
+    <div class="hero-meta"><span>{business.city}, {business.country}</span><span class="meta-dot"></span><span>{business.category}</span></div>
+  </div>
+  <div class="hero-image"><ResponsiveImage src={business.heroImage} alt={business.heroImageAlt} width={1600} height={1250} sizes="(max-width: 760px) 100vw, 55vw" priority={true} /><div class="image-caption"><span>{business.businessName}</span><span>{business.city}</span></div></div>
+</section>

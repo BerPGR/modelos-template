@@ -1,3 +1,111 @@
 {
-  "slug":"casa-serena-porto","businessName":"Casa Serena","category":"Psychology studio","city":"Porto","country":"Portugal","locale":"pt","niche":"health","primaryColor":"#2f7562","heroImage":"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=85","title":"Casa Serena | Psicologia no Porto","description":"Um espaço acolhedor para cuidar da saúde emocional no Porto.","headline":"Um espaço para se escutar com calma.","intro":"Acolhimento, escuta e cuidado psicológico em um ambiente tranquilo no Porto.","services":[{"name":"Psicoterapia individual","description":"Um espaço seguro para compreender emoções e construir novos caminhos."},{"name":"Acompanhamento online","description":"Sessões por videochamada, com a mesma atenção e cuidado."}],"hours":[{"day":"Segunda a sexta","open":"09:00","close":"19:00"}],"address":"Rua das Flores, Porto","whatsapp":"351910000001","mapsUrl":"https://maps.google.com/?q=Porto+Portugal","faqs":[{"question":"Como marco a primeira sessão?","answer":"Envie uma mensagem para conversarmos sobre disponibilidade e formato."}],"fictional":true,"watermark":true
+  "slug": "casa-serena-porto",
+  "businessName": "Casa Serena",
+  "category": "Psicologia e bem-estar",
+  "city": "Porto",
+  "country": "Portugal",
+  "locale": "pt",
+  "niche": "health",
+  "primaryColor": "#2f7562",
+  "heroImage": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=82",
+  "heroImageAlt": "Sala tranquila e iluminada de um espaço de atendimento psicológico",
+  "title": "Casa Serena | Psicologia no Porto",
+  "description": "Conceito fictício de um espaço acolhedor para cuidar da saúde emocional no Porto.",
+  "headline": "Um espaço para se escutar com calma.",
+  "intro": "Acolhimento, escuta e cuidado psicológico em um ambiente tranquilo no Porto.",
+  "services": [
+    {
+      "name": "Psicoterapia individual",
+      "description": "Um espaço seguro para compreender emoções e construir novos caminhos."
+    },
+    {
+      "name": "Terapia de casal",
+      "description": "Conversas mediadas para fortalecer o diálogo e a parceria."
+    },
+    {
+      "name": "Orientação psicológica",
+      "description": "Encontros focados para organizar dúvidas e próximos passos."
+    },
+    {
+      "name": "Acompanhamento online",
+      "description": "Sessões por videochamada com atenção e cuidado."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Sala de espera serena com poltronas confortáveis"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Sala acolhedora com luz natural"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Detalhe de um ambiente tranquilo e organizado"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Espaço de atendimento com decoração leve"
+    }
+  ],
+  "hours": [
+    {
+      "dayOfWeek": "Monday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Tuesday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Wednesday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Thursday",
+      "open": "09:00",
+      "close": "18:00"
+    },
+    {
+      "dayOfWeek": "Friday",
+      "open": "09:00",
+      "close": "17:00"
+    },
+    {
+      "dayOfWeek": "Saturday",
+      "closed": true
+    },
+    {
+      "dayOfWeek": "Sunday",
+      "closed": true
+    }
+  ],
+  "address": {
+    "streetAddress": "Rua de Exemplo, 0",
+    "postalCode": "0000-000",
+    "addressLocality": "Porto",
+    "addressCountry": "PT"
+  },
+  "addressLabel": "Rua de Exemplo, Porto",
+  "faqs": [
+    {
+      "question": "Como marco a primeira consulta?",
+      "answer": "Escreva para combinarmos disponibilidade e o formato mais adequado."
+    },
+    {
+      "question": "As sessões podem ser online?",
+      "answer": "Sim. O acompanhamento online pode ser combinado conforme a sua necessidade."
+    },
+    {
+      "question": "O que devo esperar do primeiro encontro?",
+      "answer": "É um momento para conversar sobre o que procura e esclarecer dúvidas."
+    }
+  ],
+  "sameAs": [],
+  "fictional": true,
+  "watermark": true
 }

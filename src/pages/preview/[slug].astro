@@ -1,10 +1,10 @@
 ---
 import BusinessSite from '../../components/BusinessSite.astro';
-import { BusinessSchema } from '../../config/business.schema';
+import { parseBusinessConfig } from '../../config/business.schema';
 export function getStaticPaths(){
-  const leadModules=import.meta.glob('../../config/leads/*.json',{eager:true, import:'default'});
-  return Object.values(leadModules).map((raw)=>{
-    const business=BusinessSchema.parse(raw);
+  const leadModules=import.meta.glob('../../config/leads/*.json',{eager:true,import:'default'});
+  return Object.entries(leadModules).map(([source,value])=>{
+    const business=parseBusinessConfig(value,source);
     return {params:{slug:business.slug},props:{business}};
   });
 }

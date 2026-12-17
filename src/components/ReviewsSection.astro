@@ -1,0 +1,4 @@
+---
+const { business, labels, copy, sectionOrder=4 }=Astro.props;
+---
+{business.reviews.length>0&&<section id="reviews" class="section reviews ordered-section" style={`--order:${sectionOrder}`}><div class="container"><p class="eyebrow">{labels.reviews}</p><h2 class="section-heading">{copy.reviewsHeading}</h2><div class="review-grid">{business.reviews.map((review)=><figure><blockquote>“{review.text}”</blockquote><figcaption>{review.author}<span aria-label={`${review.rating} ${labels.reviews}`}>{'★'.repeat(review.rating)}</span></figcaption></figure>)}</div></div></section>}

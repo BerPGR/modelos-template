@@ -1,0 +1,8 @@
+---
+import ResponsiveImage from './ResponsiveImage.astro';
+const { business, labels, copy, sectionOrder=2 }=Astro.props;
+---
+<section id="gallery" class="gallery-section ordered-section" style={`--order:${sectionOrder}`}>
+  <div class="container gallery-head"><div><p class="eyebrow">02 / {labels.gallery}</p><h2 class="section-heading">{copy.galleryHeading}</h2></div><p class="muted">{business.city} · {business.country}</p></div>
+  <div class="container gallery-grid">{business.gallery.map((image,index)=><div class:list={['gallery-item',`gallery-item-${index+1}`]}><ResponsiveImage src={image.src} alt={image.alt} width={1000} height={800} sizes="(max-width: 760px) 50vw, 45vw" /></div>)}</div>
+</section>

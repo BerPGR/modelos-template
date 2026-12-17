@@ -1,0 +1,24 @@
+{
+  "pricing": {
+    "oneOffPlusCare": {
+      "oneOff": "[one-off amount]",
+      "monthlyCare": "[monthly care amount]"
+    },
+    "noUpfrontMonthly": "[monthly amount with no upfront payment]"
+  },
+  "scope": [
+    "[item included in the project]",
+    "[second included item]"
+  ],
+  "validUntil": "YYYY-MM-DD",
+  "nextSteps": [
+    "[first agreed next step]",
+    "[second agreed next step]"
+  ],
+  "contact": {
+    "name": "[your name]",
+    "email": "[your email]",
+    "phone": "[your phone]",
+    "website": "[your website]"
+  }
+}

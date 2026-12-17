@@ -1,3 +1,111 @@
 {
-  "slug":"atelier-luna","businessName":"Atelier Luna","category":"Barbershop & beauty","city":"Milano","country":"Italy","locale":"it","niche":"beauty","primaryColor":"#a95168","heroImage":"https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=85","title":"Atelier Luna | Milano","description":"Un atelier di bellezza dal carattere personale a Milano.","headline":"Il tuo stile, con un tocco personale.","intro":"Un luogo intimo dedicato alla cura dei capelli e ai piccoli rituali di bellezza.","services":[{"name":"Taglio e styling","description":"Consulenza e styling pensati per valorizzare il tuo stile."},{"name":"Colore","description":"Un servizio su misura, con attenzione a ogni dettaglio."}],"gallery":["https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80","https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80"],"hours":[{"day":"Martedì - Sabato","open":"09:30","close":"19:00"}],"address":"Via Brera, Milano","whatsapp":"39020000002","instagram":"https://instagram.com/","fictional":true,"watermark":true
+  "slug": "atelier-luna",
+  "businessName": "Atelier Luna",
+  "category": "Atelier di bellezza · capelli e unghie",
+  "city": "Milano",
+  "country": "Italia",
+  "locale": "it",
+  "niche": "beauty",
+  "primaryColor": "#a95168",
+  "heroImage": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=82",
+  "heroImageAlt": "Interno luminoso e curato di un atelier di bellezza",
+  "title": "Atelier Luna | Bellezza a Milano",
+  "description": "Un atelier fittizio a Milano dedicato alla cura personale e ai piccoli rituali di bellezza.",
+  "headline": "Il tuo stile, con un tocco personale.",
+  "intro": "Un luogo intimo dedicato ai capelli, alle mani e ai piccoli rituali di bellezza.",
+  "services": [
+    {
+      "name": "Taglio e piega",
+      "description": "Consulenza e acconciatura pensate per valorizzare il tuo stile."
+    },
+    {
+      "name": "Colore",
+      "description": "Un servizio su misura, con attenzione a ogni dettaglio."
+    },
+    {
+      "name": "Manicure",
+      "description": "Una manicure curata con il colore che preferisci."
+    },
+    {
+      "name": "Decorazioni per unghie",
+      "description": "Dettagli creativi per rendere unico il tuo look."
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Postazione ordinata per una consulenza di bellezza"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Dettagli di una postazione dedicata alla cura personale"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Manicure eseguita con cura in un salone"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1571290274554-6a2eaa771e5f?auto=format&fit=crop&w=1200&q=82",
+      "alt": "Unghie curate con una manicure essenziale"
+    }
+  ],
+  "hours": [
+    {
+      "dayOfWeek": "Monday",
+      "closed": true
+    },
+    {
+      "dayOfWeek": "Tuesday",
+      "open": "09:30",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Wednesday",
+      "open": "09:30",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Thursday",
+      "open": "09:30",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Friday",
+      "open": "09:30",
+      "close": "19:00"
+    },
+    {
+      "dayOfWeek": "Saturday",
+      "open": "10:00",
+      "close": "17:00"
+    },
+    {
+      "dayOfWeek": "Sunday",
+      "closed": true
+    }
+  ],
+  "address": {
+    "streetAddress": "Via d’Esempio, 0",
+    "postalCode": "20100",
+    "addressLocality": "Milano",
+    "addressCountry": "IT"
+  },
+  "addressLabel": "Via d’Esempio, Milano",
+  "faqs": [
+    {
+      "question": "È necessario prenotare?",
+      "answer": "Ti consigliamo di scriverci per trovare l’orario più adatto."
+    },
+    {
+      "question": "Posso chiedere un servizio solo per le unghie?",
+      "answer": "Certo, scegli la manicure o le decorazioni per unghie che preferisci."
+    },
+    {
+      "question": "Come scelgo il colore?",
+      "answer": "Possiamo valutare insieme tonalità e finitura prima del servizio."
+    }
+  ],
+  "sameAs": [],
+  "fictional": true,
+  "watermark": true
 }

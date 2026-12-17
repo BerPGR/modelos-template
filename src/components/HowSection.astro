@@ -1,0 +1,6 @@
+---
+const { labels, copy, contactHref, sectionOrder=3 }=Astro.props;
+---
+<section id="how" class="how-section ordered-section" style={`--order:${sectionOrder}`}>
+  <div class="container how-inner"><div><p class="eyebrow">{labels.how}</p><h2 class="section-heading">{copy.howHeading}</h2></div><div class="how-copy"><p>{copy.howBody}</p><a class="text-link" href={contactHref}>{labels.contact} ↗</a></div></div>
+</section>

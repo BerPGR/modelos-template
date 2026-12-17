@@ -1,0 +1,4 @@
+---
+const { business, labels, copy, sectionOrder=5 }=Astro.props;
+---
+{business.hours.length>0&&<section id="hours" class="section hours ordered-section" style={`--order:${sectionOrder}`}><div class="container hours-layout"><div><p class="eyebrow">{labels.hours}</p><h2 class="section-heading">{copy.hoursHeading}</h2></div><dl class="hours-list">{business.hours.map((entry)=><div><dt>{labels.days[entry.dayOfWeek]}</dt><dd>{entry.closed?labels.closed:`${entry.open} – ${entry.close}`}</dd></div>)}</dl></div></section>}
